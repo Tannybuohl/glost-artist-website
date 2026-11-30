@@ -1,0 +1,6 @@
+{
+  "name": "glost Artist Website",
+  "description": "Real multi-page artist website for SoundCloud artist glost: dark gritty NYC underground brutalist style, 208 tracks, Top 10 charting tracks, Astray album, and official Soundcloud catalog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
